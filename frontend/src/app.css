@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0A0A0A;
+  --bg-surface: #141414;
+  --bg-elevated: #1E1E1E;
+  --border-subtle: #2A2A2A;
+  --border-active: #DC2626;
+  --accent-red: #B91C1C;
+  --accent-red-hover: #DC2626;
+  --accent-red-muted: #450A0A;
+  --text-primary: #F5F5F5;
+  --text-secondary: #A3A3A3;
+  --text-muted: #737373;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Custom brutalist scrollbar (solid colors only) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C1C;
+}
+
+/* Solid range inputs */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #2A2A2A;
+  height: 3px;
+  border-radius: 0;
+  outline: none;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #DC2626;
+  border: 1px solid #F5F5F5;
+  border-radius: 0;
+  cursor: pointer;
+}
+input[type='range']::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  background: #DC2626;
+  border: 1px solid #F5F5F5;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+mark.kw-highlight {
+  background-color: #450A0A;
+  color: #F5F5F5;
+  padding: 0 3px;
+  border-bottom: 1px solid #DC2626;
+}
